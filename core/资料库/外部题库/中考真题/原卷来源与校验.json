@@ -1,0 +1,800 @@
+{
+  "downloaded": "2026-11-23",
+  "assets": [
+    {
+      "file": "原卷/北京/2018-数学-参考答案.pdf",
+      "source": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%AD%A6%E6%95%B0%E5%AD%A6%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E5%88%B7%E4%B9%A0%E9%A2%98%E5%9C%A8%E8%BF%99%E9%87%8C/%E5%88%9D%E4%B8%AD%E7%BB%83%E4%B9%A0%E9%A2%98_%E5%B8%A6%E7%AD%94%E6%A1%88/18%E5%8C%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88/18%E5%8C%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7%E7%AD%94%E6%A1%88.pdf",
+      "origin_sha256": "e5228a124e011d4cebfa300c0f2c6ef6280192992565a1667ecccd9137867bd1",
+      "sha256": "e5228a124e011d4cebfa300c0f2c6ef6280192992565a1667ecccd9137867bd1",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "bfb1c750e27f3a4ae7225333b05057d840375890"
+    },
+    {
+      "file": "原卷/北京/2018-数学.pdf",
+      "source": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%AD%A6%E6%95%B0%E5%AD%A6%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E5%88%B7%E4%B9%A0%E9%A2%98%E5%9C%A8%E8%BF%99%E9%87%8C/%E5%88%9D%E4%B8%AD%E7%BB%83%E4%B9%A0%E9%A2%98_%E5%B8%A6%E7%AD%94%E6%A1%88/18%E5%8C%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88/18%E5%8C%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7.pdf",
+      "origin_sha256": "612c7c0740d0f2f7b3804609d9a94e24bd7487f1aa04d7bcfb6b43723b644372",
+      "sha256": "612c7c0740d0f2f7b3804609d9a94e24bd7487f1aa04d7bcfb6b43723b644372",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "d582a6cfcd61febdb10761aac3766b77e78fdaa6"
+    },
+    {
+      "file": "原卷/北京/2019-数学.pdf",
+      "source": "https://github.com/lucienwyb/beijing-zhongkao/blob/095535db4feb1f273ce2a02e23578af3df478337/papers/downloaded/2019/math/2019-math.pdf",
+      "origin_sha256": "fd8e1c0937779bd4b5d982ef6a0ad0b2080c8bc2f9097502d62762c4d7a61964",
+      "sha256": "fd8e1c0937779bd4b5d982ef6a0ad0b2080c8bc2f9097502d62762c4d7a61964",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "9ecff4c98a3cd8bd831cdcb9940bc34f0655feb3"
+    },
+    {
+      "file": "原卷/北京/2020-数学.pdf",
+      "source": "https://github.com/lucienwyb/beijing-zhongkao/blob/095535db4feb1f273ce2a02e23578af3df478337/papers/downloaded/2020/math/2020-math.pdf",
+      "origin_sha256": "de1cff11a371563efcf651b758efeffe201e090bad6e0e9df71e2d5dbe9c1359",
+      "sha256": "de1cff11a371563efcf651b758efeffe201e090bad6e0e9df71e2d5dbe9c1359",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "2af8446510c51ce0385f02b7e3ee9cdb211326f8"
+    },
+    {
+      "file": "原卷/北京/2021-数学.pdf",
+      "source": "https://github.com/lucienwyb/beijing-zhongkao/blob/095535db4feb1f273ce2a02e23578af3df478337/papers/downloaded/2021/math/2021-math.pdf",
+      "origin_sha256": "c40e7c1362a5dc39a78195b76845feb199d43341656efe0459221de1b85372aa",
+      "sha256": "c40e7c1362a5dc39a78195b76845feb199d43341656efe0459221de1b85372aa",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "d4e26cb75e3a62609ac3e64a9da1c93154f88973"
+    },
+    {
+      "file": "原卷/北京/2022-数学.pdf",
+      "source": "https://github.com/lucienwyb/beijing-zhongkao/blob/095535db4feb1f273ce2a02e23578af3df478337/papers/downloaded/2022/math/2022-math.pdf",
+      "origin_sha256": "7afafb38e2de759317b66ce9d25ffc25fba79be3a72e392465c76542f701c9b0",
+      "sha256": "7afafb38e2de759317b66ce9d25ffc25fba79be3a72e392465c76542f701c9b0",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "9d25473eaa4bb11974e326f7b830826ffc788ad3"
+    },
+    {
+      "file": "原卷/北京/2023-数学.pdf",
+      "source": "https://github.com/lucienwyb/beijing-zhongkao/blob/095535db4feb1f273ce2a02e23578af3df478337/papers/downloaded/2023/math/2023-math.pdf",
+      "origin_sha256": "69ae0cbe7610b28ec98b04fd0ab169f0a00b71de85dbc6c468bff88e8e903822",
+      "sha256": "69ae0cbe7610b28ec98b04fd0ab169f0a00b71de85dbc6c468bff88e8e903822",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "bebd5b51f64bc49a6c5374a1103731dd2471ae5a"
+    },
+    {
+      "file": "原卷/北京/2024-数学-参考答案.pdf",
+      "source": "https://github.com/lucienwyb/beijing-zhongkao/blob/095535db4feb1f273ce2a02e23578af3df478337/papers/downloaded/2024/math/2024-math-answers.pdf",
+      "origin_sha256": "affaeb17f298d16d3ad8c9ff2d558c1e2a440803c8906cf61c47ed7043b274b3",
+      "sha256": "affaeb17f298d16d3ad8c9ff2d558c1e2a440803c8906cf61c47ed7043b274b3",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "aafec7523cb76c12d50d2096656b3ed96ead264d"
+    },
+    {
+      "file": "原卷/北京/2024-数学.pdf",
+      "source": "https://github.com/lucienwyb/beijing-zhongkao/blob/095535db4feb1f273ce2a02e23578af3df478337/papers/downloaded/2024/math/2024-math-paper.pdf",
+      "origin_sha256": "d1e4c3ded7b8535ca19c8e3efacadd6fd74b546042728517efa17b70d0c8bf75",
+      "sha256": "d1e4c3ded7b8535ca19c8e3efacadd6fd74b546042728517efa17b70d0c8bf75",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "9a816a1706624076bf5b3b18cf7a1f72fb776613"
+    },
+    {
+      "file": "原卷/南京/2018-数学-参考答案.pdf",
+      "source": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%AD%A6%E6%95%B0%E5%AD%A6%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E5%88%B7%E4%B9%A0%E9%A2%98%E5%9C%A8%E8%BF%99%E9%87%8C/%E5%88%9D%E4%B8%AD%E7%BB%83%E4%B9%A0%E9%A2%98_%E5%B8%A6%E7%AD%94%E6%A1%88/2018%E5%8D%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7/2018%E5%8D%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7_%E7%AD%94%E6%A1%88.pdf",
+      "origin_sha256": "743a8fe62bb5c43af15cd5d20ae828c8ace2bce1b98dd2a960aa047dd57e79ca",
+      "sha256": "743a8fe62bb5c43af15cd5d20ae828c8ace2bce1b98dd2a960aa047dd57e79ca",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "8f76e8483a90d97215ceb6851acc9d1af414419c"
+    },
+    {
+      "file": "原卷/南京/2018-数学.pdf",
+      "source": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%AD%A6%E6%95%B0%E5%AD%A6%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E5%88%B7%E4%B9%A0%E9%A2%98%E5%9C%A8%E8%BF%99%E9%87%8C/%E5%88%9D%E4%B8%AD%E7%BB%83%E4%B9%A0%E9%A2%98_%E5%B8%A6%E7%AD%94%E6%A1%88/2018%E5%8D%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7/2018%E5%8D%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7.pdf",
+      "origin_sha256": "c103c8c4bbd3a348c3b57cbcc513952fdbda1e3d1296b7e229ca53108247d1da",
+      "sha256": "c103c8c4bbd3a348c3b57cbcc513952fdbda1e3d1296b7e229ca53108247d1da",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "5d17ae9da506b48933e79b7984604ca78282d0f8"
+    },
+    {
+      "file": "原卷/扬州/2021-数学.pdf",
+      "source": "https://file.xdf.cn/uploads/210619/1008_2106191126260ESA0RHLKQWu9Rle.pdf",
+      "sha256": "937be0d7666f146d526e8c6056cd88d2f382b836210f8e3282476424be701b5e",
+      "origin_sha256": "937be0d7666f146d526e8c6056cd88d2f382b836210f8e3282476424be701b5e",
+      "mode": "公开转载原卷扫描，共六页"
+    },
+    {
+      "file": "原卷/扬州/2026-数学.pdf",
+      "source": "https://jsnews.jschina.com.cn/jsyw/202606/t20260620_s6a36143ce4b0b6e57b5a4365.shtml",
+      "source_images": [
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d86e4b005abd8c730f0.png?image_process=resize,w_800/format,jpg",
+          "sha256": "9ff6416e5c7d44ff6354556595fcb5bfebb9831e60aa44dfaa628b381ac33bcd"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b005abd8c73121.png?image_process=resize,w_800/format,jpg",
+          "sha256": "4fd6a2e5f8c1202036103eabcb245692ec065ac59005460130177aa815a17c9a"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d85e4b0b731d23462d2.png?image_process=resize,w_800/format,jpg",
+          "sha256": "03ea7b567abad2db7e67f52a603ea7650b2b3208933a8163114ec2deb3df2e5f"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d86e4b0b731d23462d8.png?image_process=resize,w_800/format,jpg",
+          "sha256": "af0847fa42c0b4aecc482dfe25727ca474c1f4c74c69388142df1cbc8dce94f5"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b0b731d234630e.png?image_process=resize,w_800/format,jpg",
+          "sha256": "db400d9397d5947647366f8c11b453648907a980630957eb304281d3087730bc"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d86e4b005abd8c730e4.png?image_process=resize,w_800/format,jpg",
+          "sha256": "02b1d9ea5ec6c3dbd571753196d22672850fb0bb920fd6f2a68b914a5abe2c2e"
+        }
+      ],
+      "sha256": "bd33e8189fa140df94cfc34827f27db113efd68ba47387cab2e3c8a0e99f65d2",
+      "mode": "公布页数学试卷扫描图依发布顺序合成 PDF"
+    },
+    {
+      "file": "原卷/江西/2025-数学-参考答案.pdf",
+      "source": "https://jdz.gov.cn/zwzx/ztbd/ggqsydw/gzdt/P020250620341232662260.pdf",
+      "origin_sha256": "55f3aa32fc44e7e9bfc34e9240c6bc234262d953680466d38a45f259b17e1411",
+      "sha256": "55f3aa32fc44e7e9bfc34e9240c6bc234262d953680466d38a45f259b17e1411",
+      "mode": "官方公开文件"
+    },
+    {
+      "file": "原卷/江西/2025-数学.pdf",
+      "source": "https://jdz.gov.cn/zwzx/ztbd/ggqsydw/gzdt/P020250620341232336229.pdf",
+      "origin_sha256": "ab21f14747df6a212b003940be3b1a510c22686d9f242f5c1c68a39af696eee3",
+      "sha256": "ab21f14747df6a212b003940be3b1a510c22686d9f242f5c1c68a39af696eee3",
+      "mode": "官方公开文件"
+    },
+    {
+      "file": "原卷/河南/2017-数学-整理解析.pdf",
+      "source": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%AD%A6%E6%95%B0%E5%AD%A6%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E5%88%B7%E4%B9%A0%E9%A2%98%E5%9C%A8%E8%BF%99%E9%87%8C/%E5%88%9D%E4%B8%AD%E7%BB%83%E4%B9%A0%E9%A2%98_%E5%B8%A6%E7%AD%94%E6%A1%88/2017%E6%B2%B3%E5%8D%97%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%28%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%29/2017%E6%B2%B3%E5%8D%97%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6_%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf",
+      "origin_sha256": "808230e5dc18e36d7c606837b6354a848090f0fb19928bab72153afc8c1e6219",
+      "sha256": "808230e5dc18e36d7c606837b6354a848090f0fb19928bab72153afc8c1e6219",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "045148d79d3ae7dc8d682b970516010babbdf3b2"
+    },
+    {
+      "file": "原卷/河南/2017-数学.pdf",
+      "source": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%AD%A6%E6%95%B0%E5%AD%A6%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E5%88%B7%E4%B9%A0%E9%A2%98%E5%9C%A8%E8%BF%99%E9%87%8C/%E5%88%9D%E4%B8%AD%E7%BB%83%E4%B9%A0%E9%A2%98_%E5%B8%A6%E7%AD%94%E6%A1%88/2017%E6%B2%B3%E5%8D%97%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%28%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%29/2017%E6%B2%B3%E5%8D%97%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6.pdf",
+      "origin_sha256": "72c26acc05b65a4b87e5d15854be979299f6f922d8a915a0f1e02adce5a6f7b1",
+      "sha256": "72c26acc05b65a4b87e5d15854be979299f6f922d8a915a0f1e02adce5a6f7b1",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "ff14dded1e057b18f7cd31167b4261c020122f5a"
+    },
+    {
+      "file": "原卷/福建/2019-数学-参考答案.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/201906/P020190623710495707531.rar",
+      "archive_member": "福建合订本（无地理、生物）.PDF",
+      "origin_sha256": "2b598e51c3314389b596cbea364096bef94dd29210d047c777f9f3452e4e64c4",
+      "member_sha256": "e5e9d786620b9b44dfb6205aca5f6690fa191435d3de025676abbad4a0339f7e",
+      "mode": "官方合订本数学答案",
+      "sha256": "40bb1dd801e6f92abab435a5c5b74e460360d4be6081bfdd0f2ac5c74a8b17c6",
+      "upstream_pdf_pages": [
+        11,
+        16
+      ],
+      "clipped_first_top_fraction": 0.1681,
+      "clipped_last_bottom_fraction": 1
+    },
+    {
+      "file": "原卷/福建/2019-数学.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/201906/P020190623710495707531.rar",
+      "archive_member": "福建合订本（无地理、生物）.PDF",
+      "origin_sha256": "2b598e51c3314389b596cbea364096bef94dd29210d047c777f9f3452e4e64c4",
+      "member_sha256": "e5e9d786620b9b44dfb6205aca5f6690fa191435d3de025676abbad4a0339f7e",
+      "mode": "官方合订本数学试题",
+      "sha256": "4a4363d6dca3d8d21706748b697bebdbed7b20c135789827541c38b80607ec44",
+      "upstream_pdf_pages": [
+        8,
+        11
+      ],
+      "clipped_first_top_fraction": 0,
+      "clipped_last_bottom_fraction": 0.1791
+    },
+    {
+      "file": "原卷/福建/2020-数学-参考答案.pdf",
+      "source": "https://www.xmaes.cn/ggtz/202007/P020240416410945611750.pdf",
+      "origin_sha256": "cd85a096ca230ebe4d8210206062e0a9186377e6bddcf8031b27ff20db8ea76d",
+      "sha256": "2e6bfa116ffd83e8c33b3184d06babc0c76ab2ab0cc86292ef4efe9f2896c568",
+      "mode": "官方合订本数学答案",
+      "upstream_pdf_pages": [
+        12,
+        15
+      ],
+      "clipped_first_top_fraction": 0.3337,
+      "clipped_last_bottom_fraction": 1
+    },
+    {
+      "file": "原卷/福建/2020-数学.pdf",
+      "source": "https://www.xmaes.cn/ggtz/202007/P020240416410945611750.pdf",
+      "origin_sha256": "cd85a096ca230ebe4d8210206062e0a9186377e6bddcf8031b27ff20db8ea76d",
+      "sha256": "e0fb1f9117a166e5318ea04811aac52a3201b2999e2cee74daa1a6a1e086bc7a",
+      "mode": "官方合订本数学试题",
+      "upstream_pdf_pages": [
+        8,
+        12
+      ],
+      "clipped_first_top_fraction": 0.6175,
+      "clipped_last_bottom_fraction": 0.3447
+    },
+    {
+      "file": "原卷/福建/2021-数学-参考答案.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202106/P020210627507332575864.pdf",
+      "origin_sha256": "8bf7ed23df85ecb7f9e1e2185c45dd0da70d00d23cb0c09aa094b5440c88ab3a",
+      "sha256": "622172faf65743208b84664fb85ccc362cc382aca63049a5192f2e6985b84228",
+      "mode": "官方合订本数学答案",
+      "upstream_pdf_pages": [
+        11,
+        14
+      ],
+      "clipped_first_top_fraction": 0.295,
+      "clipped_last_bottom_fraction": 1
+    },
+    {
+      "file": "原卷/福建/2021-数学.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202106/P020210627507332575864.pdf",
+      "origin_sha256": "8bf7ed23df85ecb7f9e1e2185c45dd0da70d00d23cb0c09aa094b5440c88ab3a",
+      "sha256": "7fc12c5ec33a6a5a00bc882208eab504068615690dc66e8400272a5ca6737333",
+      "mode": "官方合订本数学试题",
+      "upstream_pdf_pages": [
+        8,
+        11
+      ],
+      "clipped_first_top_fraction": 0.155,
+      "clipped_last_bottom_fraction": 0.306
+    },
+    {
+      "file": "原卷/福建/2022-数学-参考答案.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202206/P020220627476637861255.pdf",
+      "origin_sha256": "02c9382a903fde30879a664c124f097dc8b8279e48fd36685a4bc94c5a63d67e",
+      "sha256": "ee4c1b167737ca36406fe324db0832cfd7fc84d8f5a88c3c89a5bbdd3022b76f",
+      "mode": "官方合订本数学答案",
+      "upstream_pdf_pages": [
+        12,
+        17
+      ],
+      "clipped_first_top_fraction": 0.7329,
+      "clipped_last_bottom_fraction": 1
+    },
+    {
+      "file": "原卷/福建/2022-数学.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202206/P020220627476637861255.pdf",
+      "origin_sha256": "02c9382a903fde30879a664c124f097dc8b8279e48fd36685a4bc94c5a63d67e",
+      "sha256": "bd3996b7b063a4f4189133728e54d2df7602b855ecfbad409907d6bbf8ffb668",
+      "mode": "官方合订本数学试题",
+      "upstream_pdf_pages": [
+        8,
+        12
+      ],
+      "clipped_first_top_fraction": 0.7689,
+      "clipped_last_bottom_fraction": 0.7439
+    },
+    {
+      "file": "原卷/福建/2023-数学-参考答案.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202306/P020230626469161406768.pdf",
+      "origin_sha256": "e63cec3823d51b03b244f0456bcf3277815c58887c491c54da3de7c42a43a616",
+      "sha256": "171dcdf0b2dbfd5750c34237d495e061cda40f60120f818e7e69f6f4eb944bdf",
+      "mode": "官方合订本数学答案",
+      "upstream_pdf_pages": [
+        16,
+        22
+      ],
+      "clipped_first_top_fraction": 0.7926,
+      "clipped_last_bottom_fraction": 1
+    },
+    {
+      "file": "原卷/福建/2023-数学.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202306/P020230626469161406768.pdf",
+      "origin_sha256": "e63cec3823d51b03b244f0456bcf3277815c58887c491c54da3de7c42a43a616",
+      "sha256": "b1b16b76db9f44040ae1b2c0cb46c97759c341469a4ff4b055f0799ba1477466",
+      "mode": "官方合订本数学试题",
+      "upstream_pdf_pages": [
+        11,
+        16
+      ],
+      "clipped_first_top_fraction": 0.2692,
+      "clipped_last_bottom_fraction": 0.8036
+    },
+    {
+      "file": "原卷/福建/2024-数学-参考答案.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/tzgg/202406/P020240621476563479575.pdf",
+      "origin_sha256": "73ecead0e2070db5306362b0dbb129350e936bb05c8912bd5f2749f7bb56f846",
+      "sha256": "fdf67f4fd32ce22ec20319b9ff17f1306d39cf8f4d2febe2a6dd7d97758eecdf",
+      "mode": "官方合订本数学答案",
+      "upstream_pdf_pages": [
+        18,
+        23
+      ],
+      "clipped_first_top_fraction": 0.0105,
+      "clipped_last_bottom_fraction": 1
+    },
+    {
+      "file": "原卷/福建/2024-数学.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/tzgg/202406/P020240621476563479575.pdf",
+      "origin_sha256": "73ecead0e2070db5306362b0dbb129350e936bb05c8912bd5f2749f7bb56f846",
+      "sha256": "7f935bed6c85533ffa792a01724b223600666d3068414a2df0b83d3e3404dca2",
+      "mode": "官方合订本数学试题",
+      "upstream_pdf_pages": [
+        11,
+        17
+      ],
+      "clipped_first_top_fraction": 0.4281,
+      "clipped_last_bottom_fraction": 1
+    },
+    {
+      "file": "原卷/福建/2025-数学-参考答案.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202506/P020250621484775049990.pdf",
+      "origin_sha256": "d058fd4db0d94266bca4420b4749c2aa2e2c783d8e41a179d55989abdf0fee06",
+      "sha256": "060e1f17b6412e49693c3bc11951a8d26c7096a77cba1f4a3e6de6e562a2ae72",
+      "mode": "官方合订本数学答案",
+      "upstream_pdf_pages": [
+        18,
+        24
+      ],
+      "clipped_first_top_fraction": 0.35,
+      "clipped_last_bottom_fraction": 1
+    },
+    {
+      "file": "原卷/福建/2025-数学.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202506/P020250621484775049990.pdf",
+      "origin_sha256": "d058fd4db0d94266bca4420b4749c2aa2e2c783d8e41a179d55989abdf0fee06",
+      "sha256": "472aecbf9e858ee42d2893a1fd0a51249e42c57cf8bab0d1550cc3853a3837ef",
+      "mode": "官方合订本数学试题",
+      "upstream_pdf_pages": [
+        12,
+        18
+      ],
+      "clipped_first_top_fraction": 0.171,
+      "clipped_last_bottom_fraction": 0.361
+    },
+    {
+      "file": "原卷/福建/2026-数学-参考答案.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/tzgg/202606/P020260623455432491102.pdf",
+      "origin_sha256": "fcc048ddaf9917ffc946746e2faeaf28ac41b38c744bfc2d9ec7b08dd5202f3b",
+      "sha256": "65134e2bee6f25a6f44f4c733c1abb23ca94c8954c34724ae0ebe43920e4596a",
+      "mode": "官方合订本数学答案",
+      "upstream_pdf_pages": [
+        16,
+        22
+      ],
+      "clipped_first_top_fraction": 0.5727,
+      "clipped_last_bottom_fraction": 1
+    },
+    {
+      "file": "原卷/福建/2026-数学.pdf",
+      "source": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/tzgg/202606/P020260623455432491102.pdf",
+      "origin_sha256": "fcc048ddaf9917ffc946746e2faeaf28ac41b38c744bfc2d9ec7b08dd5202f3b",
+      "sha256": "76bc6b895fa6e4313e84bf23b50cac1eb2cee681bab838a00331b15266bb2c17",
+      "mode": "官方合订本数学试题",
+      "upstream_pdf_pages": [
+        11,
+        16
+      ],
+      "clipped_first_top_fraction": 0.74,
+      "clipped_last_bottom_fraction": 0.5837
+    },
+    {
+      "file": "原卷/苏州/2024-数学-参考答案.png",
+      "source": "https://jyj.suzhou.gov.cn/szjyj/jyyw/202406/74442c380ce2468eb76107f1a2aa047a/images/760a8a6cbb5640d38559bf858cf8979e.png",
+      "origin_sha256": "5cfb59f554bc7c6e7f2206b656156852638533b32723f69f5ee35d70d3b5fc10",
+      "sha256": "5cfb59f554bc7c6e7f2206b656156852638533b32723f69f5ee35d70d3b5fc10",
+      "mode": "官方公开文件"
+    },
+    {
+      "file": "原卷/苏州/2024-数学.png",
+      "source": "https://jyj.suzhou.gov.cn/szjyj/jyyw/202406/74442c380ce2468eb76107f1a2aa047a/images/ddfe66c05c40413da2c78793520ef941.png",
+      "origin_sha256": "be6f6357ce140aedf42ccc1c80a3bbb19742932cf1ac5a2eb197c8ed0310ef8b",
+      "sha256": "be6f6357ce140aedf42ccc1c80a3bbb19742932cf1ac5a2eb197c8ed0310ef8b",
+      "mode": "官方公开文件"
+    },
+    {
+      "file": "原卷/苏州/2025-数学-参考答案.pdf",
+      "source": "https://suzhou.bendibao.com/news/2025620/131367_2.shtm",
+      "source_images": [
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100625_60996.png",
+          "sha256": "9bf457110b2623e0de10b28f93a4ce770e2a57c57651091b1e8955fb7efccc8b"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100636_82622.png",
+          "sha256": "ab3836152cea2dd39e14028e0decdb3200b8c280a9da673422d6d5c13cd52d41"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100648_67109.png",
+          "sha256": "d190796acbbe0ebad8f46098e3692021677ece46e77705dbb6983fb718f4d8ab"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100718_35698.png",
+          "sha256": "e556a68a45fd4987f7b0d18b71b7e0e34894cc2cdee66c238b3fc36644e3375b"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100730_73737.png",
+          "sha256": "5924f2e015477973a0feaa43514984ea32d0ea9248697906b54409dfe24213d9"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100745_20737.png",
+          "sha256": "4b77c1100a7afd5f5aa14126669e59f0c987cadfc55622fa8ecc486bf7378a0e"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100758_65792.png",
+          "sha256": "afc77b5c98c800be7211448f59696b6f389dd214af5ea096fe297211f35f9bd8"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100811_66699.png",
+          "sha256": "11968ed6841dc1d4d2eb49f25d41bc09040abf56924fce093dfb6fc0ae25c664"
+        }
+      ],
+      "sha256": "4d4c362eb85933d9c8ae921613edd22db18c083fdf4550dff33cf9eb04c86086",
+      "mode": "公布页数学试卷扫描图依发布顺序合成 PDF"
+    },
+    {
+      "file": "原卷/苏州/2025-数学.pdf",
+      "source": "https://suzhou.bendibao.com/news/2025620/131367_2.shtm",
+      "source_images": [
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100419_33057.png",
+          "sha256": "77f2800a667cde50146b94ce62df747f6593747dab7ff407ad8929cf9224fa2c"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100433_50136.png",
+          "sha256": "f241bb18505816e58041c483ccd73a56a9dab0bb6c2275bddc2408941cbc3c32"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100449_63436.png",
+          "sha256": "1819e8b71aab6d05ecb4d716c5a44038e27b27235cf728ed44b9e21ab4050ae4"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100503_77040.png",
+          "sha256": "66ee91464aa5a86d9ae608fa1f4508deffe5d7c0fdb91e94d7d03ec950dcb126"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100517_64589.png",
+          "sha256": "c04005caa7e9f6696f4dcf0d5455fde4bb1abdf6d2a2b0cd540a496f18ad0e07"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100530_74448.png",
+          "sha256": "b5e44dc0436e87f3862daafcd784bae26146d2e511de6dcbebe42cc333d21c3b"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100547_59427.png",
+          "sha256": "708dd2a18f02fcf7d2dd82d3b45f1dbe0697b2ecf57fd0f418884dd14beedadb"
+        },
+        {
+          "url": "https://imgbdb4.bendibao.com/suzhoubdb/news/20256/20/2025620100600_94110.png",
+          "sha256": "ae4cf309060d1a420a3e2154ae51f663810227b145a4b6edee2a383efd911c48"
+        }
+      ],
+      "sha256": "539be850c0939e56d9bf08505048ef9d9dea005a0d29ef8a2b1def8877b62c3d",
+      "mode": "公布页数学试卷扫描图依发布顺序合成 PDF"
+    },
+    {
+      "file": "原卷/苏州/2026-数学-参考答案.pdf",
+      "source": "https://jsnews.jschina.com.cn/jsyw/202606/t20260620_s6a36143ce4b0b6e57b5a4365.shtml",
+      "source_images": [
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b0b731d2346310.png?image_process=resize,w_800/format,jpg",
+          "sha256": "8c4d4bb53fed319c7e87611276d1653adee31248c024df87c3b0b6f3fde4cf70"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b005abd8c7311e.png?image_process=resize,w_800/format,jpg",
+          "sha256": "8c1841dc009577f4b13114dd4f39396ca7c39196cee5a9b5601de2cea7c10c5c"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b02648670c89a7.png?image_process=resize,w_800/format,jpg",
+          "sha256": "b182f552b1c3eab2afc6c25175ae78a1b5c9f8efc92d55d948b4eb9542aa7f08"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b02648670c899e.png?image_process=resize,w_800/format,jpg",
+          "sha256": "c176a95a5d9247f60446170bbddede797f456090f607675fba494cde4365c4f0"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b02648670c8986.png?image_process=resize,w_800/format,jpg",
+          "sha256": "ecf21ba096e57eccc694a2d210da2a53e615ad36069c96346476efffc57bba5f"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b02648670c8984.png?image_process=resize,w_800/format,jpg",
+          "sha256": "6b788d67c7e3db95a053820376f85a6ec0ef1dce6fb19fbab6b799c07e2487e6"
+        }
+      ],
+      "sha256": "4c034649a00682055106e67aa3bf57c31b295eb467aadb7d04720aac282fc502",
+      "mode": "公布页数学试卷扫描图依发布顺序合成 PDF"
+    },
+    {
+      "file": "原卷/苏州/2026-数学.pdf",
+      "source": "https://jsnews.jschina.com.cn/jsyw/202606/t20260620_s6a36143ce4b0b6e57b5a4365.shtml",
+      "source_images": [
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b0b731d234630c.png?image_process=resize,w_800/format,jpg",
+          "sha256": "18b292db5d2165d4c787a270b275cf2d9cf46740e28af8e92e9eaaf491b15b93"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b0b731d2346300.png?image_process=resize,w_800/format,jpg",
+          "sha256": "cc631fb71f67b041d29a077b650cccfddb88d39bc8dfdc704d776aeff77ce45a"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b0b731d2346303.png?image_process=resize,w_800/format,jpg",
+          "sha256": "f52004695f87fcde5915b6fced82a8829c879b06035ae17ecc2b5902432cfea8"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b005abd8c73124.png?image_process=resize,w_800/format,jpg",
+          "sha256": "22ed18d364723166ef864b2be840aedfc557fc2794586497078c89ec681e634c"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b0b731d2346304.png?image_process=resize,w_800/format,jpg",
+          "sha256": "d9cd3cef73c3c21fe1aa6f9173ceb8ce4f652680d3ef8b4ed7ebcfa0a154b845"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b005abd8c7311a.png?image_process=resize,w_800/format,jpg",
+          "sha256": "02133d8f243a621df3f3833ae0457192cadfe690e67c960560bcb93e637da743"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d87e4b0b731d2346315.png?image_process=resize,w_800/format,jpg",
+          "sha256": "ac519025587922f0929f19ca7245c30b15f69da9fce8cd2b1301e30cc60f8ff9"
+        },
+        {
+          "url": "https://jcdn.xhby.net/dams-res/editing/image/202606/20/6a360d86e4b0b731d23462e8.png?image_process=resize,w_800/format,jpg",
+          "sha256": "cd20516895c89d0e8be41c726e4a1fbfe2344523f1426ca206994ff5f65f0746"
+        }
+      ],
+      "sha256": "1686c06ba6fe1380b9c4eee8ae6c1e6f7dd0aedbcf1da1712be83bae9841ac78",
+      "mode": "公布页数学试卷扫描图依发布顺序合成 PDF"
+    },
+    {
+      "file": "原卷/重庆/2017-数学-A卷-整理解析.pdf",
+      "source": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%AD%A6%E6%95%B0%E5%AD%A6%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E5%88%B7%E4%B9%A0%E9%A2%98%E5%9C%A8%E8%BF%99%E9%87%8C/%E5%88%9D%E4%B8%AD%E7%BB%83%E4%B9%A0%E9%A2%98_%E5%B8%A6%E7%AD%94%E6%A1%88/%E5%88%9D%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%87%8D%E5%BA%86%E5%B8%82%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7/%E5%88%9D%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%87%8D%E5%BA%86%E5%B8%82%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7-%E7%AD%94%E6%A1%88.pdf",
+      "origin_sha256": "fa7285375db738bb903ba5a03fc5ba52bb985140648082481203d8547bceba0d",
+      "sha256": "fa7285375db738bb903ba5a03fc5ba52bb985140648082481203d8547bceba0d",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "98be9a4fea69ccd485b79e4cc92e3698a2d62e0b"
+    },
+    {
+      "file": "原卷/重庆/2017-数学-A卷.pdf",
+      "source": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%AD%A6%E6%95%B0%E5%AD%A6%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E5%88%B7%E4%B9%A0%E9%A2%98%E5%9C%A8%E8%BF%99%E9%87%8C/%E5%88%9D%E4%B8%AD%E7%BB%83%E4%B9%A0%E9%A2%98_%E5%B8%A6%E7%AD%94%E6%A1%88/%E5%88%9D%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%87%8D%E5%BA%86%E5%B8%82%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7/%E5%88%9D%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%87%8D%E5%BA%86%E5%B8%82%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7.pdf",
+      "origin_sha256": "b1419c98364db3cb99749c8dd7f98214bc4f5f30c2260741e486410b941afe3b",
+      "sha256": "b1419c98364db3cb99749c8dd7f98214bc4f5f30c2260741e486410b941afe3b",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "27276cb40172ad39010e37ea538061ceb1e7b476"
+    },
+    {
+      "file": "整理源/上海/LICENSE",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/LICENSE",
+      "origin_sha256": "82aeb1d45bbffc81475911a178bb5e6fc9a958f1a68502e6c28c8833518dd5ad",
+      "sha256": "82aeb1d45bbffc81475911a178bb5e6fc9a958f1a68502e6c28c8833518dd5ad",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "a6854b83d7e3efd075a74a8740339fdbdf0acd22"
+    },
+    {
+      "file": "整理源/上海/images/p1.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p1.png",
+      "origin_sha256": "23d2f0ad812df91420aa64d7d65cbcc31654c79e8cfd0b6baaf4100120e71de8",
+      "sha256": "23d2f0ad812df91420aa64d7d65cbcc31654c79e8cfd0b6baaf4100120e71de8",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "35202561d9cdeec63293d281d900258c97d19ee8"
+    },
+    {
+      "file": "整理源/上海/images/p2.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p2.png",
+      "origin_sha256": "3663fb6f75dde8529c80556fc974b0d5c90d035c794428f25f1b3a95384d3698",
+      "sha256": "3663fb6f75dde8529c80556fc974b0d5c90d035c794428f25f1b3a95384d3698",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "3de396b39cb9120ab40c019f7e40c000dce1f607"
+    },
+    {
+      "file": "整理源/上海/images/p3.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p3.png",
+      "origin_sha256": "a0c353ea470222d75ddce2175632de86f4ab866be2f0c21455745479d9dc6b5e",
+      "sha256": "a0c353ea470222d75ddce2175632de86f4ab866be2f0c21455745479d9dc6b5e",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "b5735304f30ca6274d8f72357e8f5f3dd60e265d"
+    },
+    {
+      "file": "整理源/上海/images/p4.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p4.png",
+      "origin_sha256": "ff6d9a9a3158458c110f0d83a0b2f47a58bef261501497a6d03de50758614d51",
+      "sha256": "ff6d9a9a3158458c110f0d83a0b2f47a58bef261501497a6d03de50758614d51",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "a1df0d591e9d02ed89263af390f8139c29905d98"
+    },
+    {
+      "file": "整理源/上海/images/p5.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p5.png",
+      "origin_sha256": "8364f12d2e60967f504af865f70217d9c36efd20951b14ebc3e785d091287ac4",
+      "sha256": "8364f12d2e60967f504af865f70217d9c36efd20951b14ebc3e785d091287ac4",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "4ac2cc392402e9a096d7aedc66bba473e060c503"
+    },
+    {
+      "file": "整理源/上海/images/p6.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p6.png",
+      "origin_sha256": "df357e02c3e1e94c2d1c45af7f15c32795fec8118ca583e65b781127895a3cff",
+      "sha256": "df357e02c3e1e94c2d1c45af7f15c32795fec8118ca583e65b781127895a3cff",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "f0a0ca6977d5f56bf7c7b14ecd970adabe169733"
+    },
+    {
+      "file": "整理源/上海/images/p7.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p7.png",
+      "origin_sha256": "577724832c0da52e88451bfd15a8da18c915ef9042f7d72f7ebd6b18e6d7380b",
+      "sha256": "577724832c0da52e88451bfd15a8da18c915ef9042f7d72f7ebd6b18e6d7380b",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "66b2b6a8ef9e87f7274ccc021418faa47c7918f2"
+    },
+    {
+      "file": "整理源/上海/images/p8-2.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p8-2.png",
+      "origin_sha256": "39985a73e33c59abb3beb2ab9606b0a9aafb5c470cd9407339a492d1ad62189e",
+      "sha256": "39985a73e33c59abb3beb2ab9606b0a9aafb5c470cd9407339a492d1ad62189e",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "504edad5a3619bcf05b76b373be6881d94a41578"
+    },
+    {
+      "file": "整理源/上海/images/p8.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p8.png",
+      "origin_sha256": "103af1c71f6d3f05db477dc575e8e754709f6112ea32b24e18f7f525ef23679e",
+      "sha256": "103af1c71f6d3f05db477dc575e8e754709f6112ea32b24e18f7f525ef23679e",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "53dbc0d8321235f1c35114e05f2f437e19e90648"
+    },
+    {
+      "file": "整理源/上海/images/p9-2.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p9-2.png",
+      "origin_sha256": "76c62a3e56ceb353b8333ad73e4040bcf9901c0245ee9ec843f5c1477c92c335",
+      "sha256": "76c62a3e56ceb353b8333ad73e4040bcf9901c0245ee9ec843f5c1477c92c335",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "34f9e2e89e9fa6d6aaa7f4b24c82f24d2b3a0d2a"
+    },
+    {
+      "file": "整理源/上海/images/p9.png",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/images/p9.png",
+      "origin_sha256": "7c6618f7b075b0fb6ed3350a99505a03c6c4db4a44dd2c1a80af9f3980b2f810",
+      "sha256": "7c6618f7b075b0fb6ed3350a99505a03c6c4db4a44dd2c1a80af9f3980b2f810",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "3c71862e52a67296fb6116e5ad4932e8c2303686"
+    },
+    {
+      "file": "整理源/上海/paper0.pdf",
+      "source": "https://github.com/Code1ce/2024-shzk-Math/blob/cce7ff6c8be72c36290919fa3149aa72fea260ad/paper0.pdf",
+      "origin_sha256": "29895a6a78e8d52c8b3a1bddb5d81afe484e0013aed2cbabf8842927a2d9c520",
+      "sha256": "29895a6a78e8d52c8b3a1bddb5d81afe484e0013aed2cbabf8842927a2d9c520",
+      "mode": "GitHub 转存或转排",
+      "git_blob": "d337a84cea40c66a60c3e0d1030b7499afc35ec5"
+    },
+    {
+      "file": "原卷/北京/2018-数学-卷面补齐版.pdf",
+      "source": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%AD%A6%E6%95%B0%E5%AD%A6%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E5%88%B7%E4%B9%A0%E9%A2%98%E5%9C%A8%E8%BF%99%E9%87%8C/%E5%88%9D%E4%B8%AD%E7%BB%83%E4%B9%A0%E9%A2%98_%E5%B8%A6%E7%AD%94%E6%A1%88/18%E5%8C%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88/18%E5%8C%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7.pdf",
+      "source_other": "https://github.com/TapXWorld/ChinaTextbook/blob/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%AD%A6%E6%95%B0%E5%AD%A6%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E5%88%B7%E4%B9%A0%E9%A2%98%E5%9C%A8%E8%BF%99%E9%87%8C/%E5%88%9D%E4%B8%AD%E7%BB%83%E4%B9%A0%E9%A2%98_%E5%B8%A6%E7%AD%94%E6%A1%88/18%E5%8C%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88/18%E5%8C%97%E4%BA%AC%E4%B8%AD%E8%80%83%E6%95%B0%E5%AD%A6%E8%AF%95%E5%8D%B7%E7%AD%94%E6%A1%88.pdf",
+      "origin_sha256": "612c7c0740d0f2f7b3804609d9a94e24bd7487f1aa04d7bcfb6b43723b644372",
+      "sha256": "bf3d9b61da60b043e32da3b520d7c611f97ab8036737d4e048923ab032c48715",
+      "second_origin_sha256": "e5228a124e011d4cebfa300c0f2c6ef6280192992565a1667ecccd9137867bd1",
+      "mode": "原卷缺页补齐：既有 PDF 第1–7页，既有参考答案 PDF 第5页为带卷面页码的第8页",
+      "independent_locator": "https://www.974.cn/tool/exam/beijing/2018-math/"
+    },
+    {
+      "file": "原卷/北京/2025-数学-社区整理与解析.pdf",
+      "source": "https://cdn.xschu.com/zixunzhan/17549625630572025%E5%8C%97%E4%BA%AC%E4%B8%AD%E8%80%83%E7%9C%9F%E9%A2%98%E6%95%B0%E5%AD%A6%EF%BC%88%E6%9C%89%E7%AD%94%E6%A1%88%EF%BC%89.pdf",
+      "secondary_source": "https://www.974.cn/tool/exam/beijing/2025-math/",
+      "origin_sha256": "885ad5b5a2a51f22bd64600f2d8f7b3a5077b0982bcfc2bf8a7b031587bc6ef4",
+      "sha256": "885ad5b5a2a51f22bd64600f2d8f7b3a5077b0982bcfc2bf8a7b031587bc6ef4",
+      "mode": "社区重排与整理答案，卷题位置核对",
+      "pages": 29
+    },
+    {
+      "file": "原卷/深圳/2025-数学-媒体重排与附答.pdf",
+      "source": "https://img.gaokaozhitongche.com/resource/pdf/paper/202507/20250701063517_Peuwhs.pdf",
+      "secondary_source": "https://zkzy-prod.oss-cn-shenzhen.aliyuncs.com/minapp/downloadCenter/zdsc_2025.pdf",
+      "origin_sha256": "de5b2ba0046de1bcc0366ac3cb9a6be3a10887f0f652e607b4cbb822e5e2244e",
+      "sha256": "de5b2ba0046de1bcc0366ac3cb9a6be3a10887f0f652e607b4cbb822e5e2244e",
+      "mode": "媒体重排合订，混有版次差异；第1–6页为题，第7–12页为附答",
+      "pages": 12
+    },
+    {
+      "file": "原卷/广东/2025-数学-省卷扫描与附答.pdf",
+      "source": "https://img.gaokaozhitongche.com/resource/pdf/paper/202507/20250703020601_y0gvw6.pdf",
+      "secondary_source": "https://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202507/20250701120059_UDyICl.pdf",
+      "origin_sha256": "695fe9fe2bf360b07cebb7524c3bf8c1dbc0699e4be307f563fc0176e042d75b",
+      "sha256": "695fe9fe2bf360b07cebb7524c3bf8c1dbc0699e4be307f563fc0176e042d75b",
+      "pages": 13,
+      "mode": "广东省数学卷扫描媒体转存，印刷题面第1–7页，合订参考答第8–13页，附原水印与手写痕迹"
+    },
+    {
+      "file": "原卷/湖南/2024-数学-媒体重排与解析.pdf",
+      "source": "https://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202406/20240627064727_L4pcfm.pdf",
+      "secondary_source": "https://jyt.hunan.gov.cn/sjyt/hnsjyksy/web/ksyzkzx/202401/t20240112_32624446.html",
+      "origin_sha256": "f7a256cba58e3a839ecdd50a3da749d6da10ea7e9d66b1497e8579716ddfbdee",
+      "sha256": "f7a256cba58e3a839ecdd50a3da749d6da10ea7e9d66b1497e8579716ddfbdee",
+      "pages": 28,
+      "mode": "媒体重排，第1–7 PDF页是卷面，第8–28页是整理讲解。试卷告知六页为原排版，库内位置按电子页。"
+    },
+    {
+      "file": "原卷/安徽/2025-数学-研究院卷面与评分参考.pdf",
+      "source": "https://www.wz910.com/yjy/show.asp?id=1249",
+      "secondary_source": "https://zy.21cnjy.com/23220119",
+      "exam_notice": "https://www.guangde.gov.cn/Jczwgk/show/3501082.html",
+      "scan_pages": [
+        {
+          "page": 1,
+          "source": "https://www.wz910.com/yjy/UploadFile/image/20250623/20250623102537003700.jpg",
+          "sha256": "1aab111b9f78a504cdec4d154a154dd3ed521640ac3d166cd8e76d47600bee11"
+        },
+        {
+          "page": 2,
+          "source": "https://www.wz910.com/yjy/UploadFile/image/20250623/20250623102584748474.jpg",
+          "sha256": "0dd9230a01fd228cc8ce0570e6833028a068ac16a61bdec0b8c404741b6c991b"
+        },
+        {
+          "page": 3,
+          "source": "https://www.wz910.com/yjy/UploadFile/image/20250623/20250623102618621862.jpg",
+          "sha256": "9fad6d3992ec21322f5b717e5df0a3db6169cdb7d8f3d1074009374664666010"
+        },
+        {
+          "page": 4,
+          "source": "https://www.wz910.com/yjy/UploadFile/image/20250623/20250623102696509650.jpg",
+          "sha256": "7d7a95213ecb6f2dc7895ee294a143c3a7d0a988420bf6e908bbb66bcb2de952"
+        },
+        {
+          "page": 5,
+          "source": "https://www.wz910.com/yjy/UploadFile/image/20250623/20250623102673127312.jpg",
+          "sha256": "a13a387de713af7d442ada48c6b9ab71bc13dfdaf6ea947616727ac7a2d2d85e"
+        }
+      ],
+      "sha256": "6d822a377d5bb855f778595136415292bd0c686aeb3115ca0c6b4d8a16fe1341",
+      "pages": 5,
+      "mode": "将教研院公开 5 张原 JPEG 无损封装成 PDF：第1–3页卷面，第4–5页评分参考；卷头裁切处以来源页和交叉转载核验年代。保留原图像哈希。"
+    },
+    {
+      "file": "原卷/湖南/2025-数学-媒体图片卷.pdf",
+      "source": "https://www.zhongkao.com/e/20250629/6860f25407e05.shtml",
+      "secondary_source": "https://zy.21cnjy.com/23272446",
+      "pages": 9,
+      "scan_pages": [
+        {
+          "page": 1,
+          "source": "https://files.eduuu.com/img/2025/06/29/155745_6860f1f974d9a.png",
+          "sha256": "08bcc7894693430989eeb6d75a2c8de4debba9a66be46d9505b64c93665ca893"
+        },
+        {
+          "page": 2,
+          "source": "https://files.eduuu.com/img/2025/06/29/155745_6860f1f99eceb.png",
+          "sha256": "e86a5e77d454786b9069cd9cfda0cc0b6ea53f896ff902febe57d3d99e93ba20"
+        },
+        {
+          "page": 3,
+          "source": "https://files.eduuu.com/img/2025/06/29/155746_6860f1fa3af01.png",
+          "sha256": "84567d28df2f3c4f206b3bfc79fba0b672d8ac2263d563aa31bd5464d3ed9656"
+        },
+        {
+          "page": 4,
+          "source": "https://files.eduuu.com/img/2025/06/29/155746_6860f1fa666ec.png",
+          "sha256": "b5e90029ba31f3336c957cb3bc0550e4f601aaadba84a7aed412f7ed209db667"
+        },
+        {
+          "page": 5,
+          "source": "https://files.eduuu.com/img/2025/06/29/155747_6860f1fb8308b.png",
+          "sha256": "c33cdac934f6c2495f029629bb13d8dae601d48146a4d533a286b0e104750faa"
+        },
+        {
+          "page": 6,
+          "source": "https://files.eduuu.com/img/2025/06/29/155747_6860f1fbac82b.png",
+          "sha256": "165c71f259bba2a37cc257b3e058918f4f14f5016c9ed3b815160d4bcc4b9337"
+        },
+        {
+          "page": 7,
+          "source": "https://files.eduuu.com/img/2025/06/29/155748_6860f1fc465e0.png",
+          "sha256": "e6280b33a1c264e5d3b7969065ed95dbcb204b025eddf8e554352c16bdb93c04"
+        },
+        {
+          "page": 8,
+          "source": "https://files.eduuu.com/img/2025/06/29/155748_6860f1fc5fd59.png",
+          "sha256": "1b9e803c3c791e858e5e6fe232ed6cfcc64f285008f96b4261c1080c26e42e29"
+        },
+        {
+          "page": 9,
+          "source": "https://files.eduuu.com/img/2025/06/29/155748_6860f1fcde68d.png",
+          "sha256": "aa987c703f470788f63f1f5e677c97ceaf3502b821fecbbda8e63ec5e10145f7"
+        }
+      ],
+      "sha256": "f27f162b619c2fecbb7e8f9f19e2c7ed4e2f8ff84b7c23bb427dc670204817c3",
+      "mode": "中考网公开 8 个文章页中的 9 个试题图逐像素无损合成，排除页面二维码。第 4 个网页连续发布两图，故按实际图页 1–9 定位。电子 PDF 不含答案。"
+    }
+  ],
+  "candidate_catalog_count": 925,
+  "catalog_source": "https://github.com/huyue-yue/zhongkao-gaokao-zhenti/blob/343ef1cd257003fe42a56e20fa1eeaaab1586427/papers_catalog.csv",
+  "catalog_source_sha256": "2a3f95ce80d67c353645d2bfb7730d800802ec21a8de0dfa45242164ffc73066"
+}

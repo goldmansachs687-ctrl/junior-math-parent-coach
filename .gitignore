@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv/
+__pycache__/
+.pytest_cache/
+*.pdf
+*.zip
+*.[pP][dD][fF]
+*.[zZ][iI][pP]
+data_heavy/
+logs/
+local_records/
+.验收/
+tmp/
+.DS_Store
